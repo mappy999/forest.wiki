@@ -10,4 +10,5 @@ Welcome to the forest wiki!
 TODO  
 proxy設定  
 実行中にスタックダンプされるやつの原因究明  
+(バックグラウンドタスクでUI触ってる？)
 
