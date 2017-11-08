@@ -5,3 +5,9 @@ Welcome to the forest wiki!
 ・bbsmenu取得先の変更とユーザー設定可能に  
 ・NSURLConnection から NSURLSession への置き換え  
 
+
+
+TODO  
+proxy設定  
+実行中にスタックダンプされるやつの原因究明  
+
