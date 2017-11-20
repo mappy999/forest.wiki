@@ -5,11 +5,12 @@ Welcome to the forest wiki!
 ・bbsmenu取得先の変更とユーザー設定可能に  
 ・NSURLConnection から NSURLSession への置き換え  
 ・dat変換用javascript差し替え  
-
+・proxy設定  
+・safari等からzipをテーマに取り込み可能に　
 
 
 TODO  
-proxy設定  
 実行中にスタックダンプされるやつの原因究明  
 (バックグラウンドタスクでUI触ってる？)
+UA差し替え可能に
 
