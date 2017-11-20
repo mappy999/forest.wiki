@@ -12,5 +12,5 @@ Welcome to the forest wiki!
 TODO  
 実行中にスタックダンプされるやつの原因究明  
 (バックグラウンドタスクでUI触ってる？)
-UA差し替え可能に
+UA差し替え可能に　
 iPhoneXで色々不具合
